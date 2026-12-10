@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #385943;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #e2efe0;
+  --color-on-primary-container: #1d3525;
+
+  --color-hijau-sage: #7a9b76;
+  --color-on-hijau-sage: #0f2215;
+  --color-hijau-gelap: #385943;
+  --color-krem-hangat: #f7f3e8;
+  --color-putih: #ffffff;
+
+  --color-oranye-tomat: #e9864a;
+  --color-on-oranye-tomat: #2b1103;
+  --color-secondary: #c65d24;
+  --color-on-secondary: #101010;
+  --color-secondary-container: #ffede5;
+  --color-on-secondary-container: #532200;
+
+  --color-kuning-lembut: #f2d98d;
+  --color-on-kuning-lembut: #382c06;
+  --color-warning: #f2d98d;
+  --color-on-warning: #382c06;
+
+  --color-merah-lembut: #c95d52;
+  --color-error: #b5443a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffedea;
+  --color-on-error-container: #7a2018;
+
+  --color-abu-abu-teks: #6b706a;
+  --color-surface: #f7f3e8;
+  --color-on-surface: #1c1c15;
+  --color-surface-container-low: #fefcf7;
+  --color-surface-container: #ffffff;
+  --color-surface-container-high: #efeae0;
+  --color-on-surface-variant: #595e58;
+  --color-outline: #8c918a;
+  --color-outline-variant: #dfdbd0;
+
+  --font-headline: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-title: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --font-label: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-numeric: "Plus Jakarta Sans", system-ui, sans-serif;
+
+  --radius-sm: 8px;
+  --radius-DEFAULT: 12px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+    -webkit-tap-highlight-color: transparent;
+    overflow-x: clip;
+  }
+
+  body {
+    min-height: 100dvh;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-headline);
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+.material-symbols-filled {
+  font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
+
+  html, body {
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+}

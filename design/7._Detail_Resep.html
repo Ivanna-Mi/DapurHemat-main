@@ -1,0 +1,272 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DapurHemat — Detail Resep</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="45d694e068bb8b44===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#385943',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E2EFE0',
+        'on-primary-container': '#1D3525',
+        'hijau-sage': '#7A9B76',
+        'on-hijau-sage': '#0F2215',
+        'hijau-gelap': '#385943',
+        'krem-hangat': '#F7F3E8',
+        'putih': '#FFFFFF',
+        'oranye-tomat': '#E9864A',
+        'on-oranye-tomat': '#2B1103',
+        'secondary': '#C65D24',
+        'on-secondary': '#101010',
+        'secondary-container': '#FFEDE5',
+        'on-secondary-container': '#532200',
+        'kuning-lembut': '#F2D98D',
+        'on-kuning-lembut': '#382C06',
+        'warning': '#F2D98D',
+        'on-warning': '#382C06',
+        'merah-lembut': '#C95D52',
+        'error': '#B5443A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#7A2018',
+        'abu-abu-teks': '#6B706A',
+        'surface': '#F7F3E8',
+        'on-surface': '#1C1C15',
+        'surface-container-low': '#FEFCF7',
+        'surface-container': '#FFFFFF',
+        'surface-container-high': '#EFEAE0',
+        'on-surface-variant': '#595E58',
+        'outline': '#8C918A',
+        'outline-variant': '#DFDBD0',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '20px',
+        'card-pad': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'numeric': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', fontWeight: '600' }],
+        'title-lg': ['16px', { lineHeight: '22px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', fontWeight: '500' }],
+        'numeric-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'numeric-md': ['16px', { lineHeight: '22px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto bg-surface flex flex-col">
+
+    <!-- Contextual Header -->
+    <header class="sticky top-0 z-20 bg-surface/95 border-b border-outline-variant/50 px-page-margin py-gutter-md flex items-center justify-between">
+      <a href="../rekomendasi-resep/RekomendasiResep.html" aria-label="Kembali ke Rekomendasi Resep" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container border border-outline-variant/60 text-on-surface hover:bg-primary-container transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">arrow_back</span>
+      </a>
+      <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Detail resep</span>
+      <button type="button" aria-label="Simpan resep" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container border border-outline-variant/60 text-primary hover:bg-primary-container transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">bookmark_border</span>
+      </button>
+    </header>
+
+    <main class="flex-1 flex flex-col gap-gutter-xl pb-section">
+
+      <!-- Dish Photo -->
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrCUwuuCKtBT8jBb7qfCC-d5IdG38Uqybi7HW2WsMw6k1aLx0g736sMo7uplwj8dd1L1YiAw4gCIJruhlcrzFm2xl9eAvW0vRYvSEg-fQFwZQejfmLpueryqtNXO9HVBiBktzgopKG3GxPUXwEyGWJRkleWVWlsceCYfbI6xnSNVcL6ctv4ItMWG0ieZKenBx3YIy1nOYh4jWGYytC0GNYp9Sj-7_hNn6UqWa0tedkMVQtCP5rb-5v29IIw7Ng" alt="Tumis Bayam Bawang Putih hangat siap santap" class="w-full h-56 object-cover" data-stitch-original-src="a0ab43ed83ef1f2c===../../images/recipe_tumis_bayam.jpg">
+
+      <div class="px-page-margin flex flex-col gap-section">
+
+        <!-- Title & Metadata -->
+        <section class="flex flex-col gap-gutter-md">
+          <h1 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-primary">Tumis Bayam Bawang Putih</h1>
+
+          <div class="grid grid-cols-3 gap-gutter-sm">
+            <div class="bg-surface-container rounded-md p-gutter-md border border-outline-variant/60 text-center">
+              <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">schedule</span>
+              <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface mt-gutter-xs">15 menit</p>
+            </div>
+            <div class="bg-surface-container rounded-md p-gutter-md border border-outline-variant/60 text-center">
+              <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">restaurant</span>
+              <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface mt-gutter-xs">2 porsi</p>
+            </div>
+            <div class="bg-surface-container rounded-md p-gutter-md border border-outline-variant/60 text-center">
+              <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">sentiment_satisfied</span>
+              <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface mt-gutter-xs">Mudah</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Ingredients List -->
+        <section class="flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Bahan-bahan</h2>
+
+          <div class="bg-surface-container rounded-lg p-card-pad border border-outline-variant/60 shadow-sm flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">1 ikat bayam hijau</span>
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-primary-container text-on-primary-container shrink-0">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">Tersedia</span>
+              </span>
+            </div>
+
+            <div class="border-t border-outline-variant/40 pt-gutter-md flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">3 siung bawang putih, iris tipis</span>
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-primary-container text-on-primary-container shrink-0">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">Tersedia</span>
+              </span>
+            </div>
+
+            <div class="border-t border-outline-variant/40 pt-gutter-md flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">1 buah tomat merah, potong dadu</span>
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-primary-container text-on-primary-container shrink-0">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">Tersedia</span>
+              </span>
+            </div>
+
+            <div class="border-t border-outline-variant/40 pt-gutter-md flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Garam &amp; kaldu jamur secukupnya</span>
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-primary-container text-on-primary-container shrink-0">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">Tersedia</span>
+              </span>
+            </div>
+
+            <div class="border-t border-outline-variant/40 pt-gutter-md flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">2 sdm minyak goreng</span>
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container shrink-0">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">shopping_bag</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">Perlu dibeli</span>
+              </span>
+            </div>
+          </div>
+
+          <button type="button" id="addMissingBtn" class="inline-flex items-center justify-center gap-gutter-xs min-h-11 px-gutter-md rounded-full bg-secondary-container/70 text-on-secondary-container font-label hover:bg-secondary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_shopping_cart</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Tambahkan bahan yang kurang ke daftar belanja</span>
+          </button>
+          <p id="shoppingAddedMsg" class="hidden text-center text-body-sm font-body text-primary bg-primary-container rounded-DEFAULT py-gutter-sm px-gutter-md">
+            Minyak goreng ditambahkan ke daftar belanja!
+          </p>
+        </section>
+
+        <!-- Cooking Steps -->
+        <section class="flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Langkah memasak</h2>
+
+          <ol class="flex flex-col gap-gutter-md">
+            <li class="bg-surface-container rounded-lg p-card-pad border border-outline-variant/60 flex items-start gap-gutter-md">
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary text-on-primary font-label text-label-md shrink-0 tabular-nums">1</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">Cuci bersih bayam hijau, petik daunnya, lalu tiriskan agar tidak terlalu berair saat ditumis.</p>
+            </li>
+            <li class="bg-surface-container rounded-lg p-card-pad border border-outline-variant/60 flex items-start gap-gutter-md">
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary text-on-primary font-label text-label-md shrink-0 tabular-nums">2</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">Panaskan minyak goreng dengan api sedang, tumis bawang putih hingga harum dan sedikit keemasan.</p>
+            </li>
+            <li class="bg-surface-container rounded-lg p-card-pad border border-outline-variant/60 flex items-start gap-gutter-md">
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary text-on-primary font-label text-label-md shrink-0 tabular-nums">3</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">Masukkan potongan tomat dan bayam. Aduk cepat sekitar 2 menit hingga bayam layu segar, lalu bumbui garam dan kaldu jamur.</p>
+            </li>
+          </ol>
+        </section>
+
+        <!-- Primary CTA -->
+        <section class="pt-gutter-xs">
+          <button type="button" id="startCookingBtn" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-12 px-gutter-xl py-gutter-md rounded-full bg-primary text-on-primary font-label shadow-sm hover:opacity-90">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">skillet</span>
+            <span data-design-text-token="label-lg" class="text-label-lg font-label">Mulai memasak</span>
+          </button>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav aria-label="Navigasi utama" class="sticky bottom-0 z-20 bg-surface-container border-t border-outline-variant/60 px-gutter-sm py-gutter-xs grid grid-cols-4 items-center">
+      <a href="../beranda/Beranda.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-sm rounded-md text-on-surface-variant hover:text-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Beranda</span>
+      </a>
+      <a href="../dapur/Dapur.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-sm rounded-md text-primary bg-primary-container/50">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">kitchen</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Dapur</span>
+      </a>
+      <a href="../riwayat/Riwayat.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-sm rounded-md text-on-surface-variant hover:text-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">receipt_long</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Riwayat</span>
+      </a>
+      <a href="../profil/Profil.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-sm rounded-md text-on-surface-variant hover:text-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Profil</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    document.getElementById('addMissingBtn').addEventListener('click', () => {
+      document.getElementById('shoppingAddedMsg').classList.remove('hidden');
+    });
+    document.getElementById('startCookingBtn').addEventListener('click', (e) => {
+      const btn = e.currentTarget;
+      btn.querySelector('span:last-child').textContent = 'Selamat memasak! 🍳';
+    });
+  </script>
+
+
+</body></html>

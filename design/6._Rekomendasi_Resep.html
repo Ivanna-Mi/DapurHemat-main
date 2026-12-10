@@ -1,0 +1,282 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DapurHemat — Rekomendasi Resep</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="45d694e068bb8b44===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#385943',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E2EFE0',
+        'on-primary-container': '#1D3525',
+        'hijau-sage': '#7A9B76',
+        'on-hijau-sage': '#0F2215',
+        'hijau-gelap': '#385943',
+        'krem-hangat': '#F7F3E8',
+        'putih': '#FFFFFF',
+        'oranye-tomat': '#E9864A',
+        'on-oranye-tomat': '#2B1103',
+        'secondary': '#C65D24',
+        'on-secondary': '#101010',
+        'secondary-container': '#FFEDE5',
+        'on-secondary-container': '#532200',
+        'kuning-lembut': '#F2D98D',
+        'on-kuning-lembut': '#382C06',
+        'warning': '#F2D98D',
+        'on-warning': '#382C06',
+        'merah-lembut': '#C95D52',
+        'error': '#B5443A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#7A2018',
+        'abu-abu-teks': '#6B706A',
+        'surface': '#F7F3E8',
+        'on-surface': '#1C1C15',
+        'surface-container-low': '#FEFCF7',
+        'surface-container': '#FFFFFF',
+        'surface-container-high': '#EFEAE0',
+        'on-surface-variant': '#595E58',
+        'outline': '#8C918A',
+        'outline-variant': '#DFDBD0',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '20px',
+        'card-pad': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'numeric': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', fontWeight: '600' }],
+        'title-lg': ['16px', { lineHeight: '22px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', fontWeight: '500' }],
+        'numeric-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'numeric-md': ['16px', { lineHeight: '22px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto bg-surface flex flex-col">
+
+    <!-- Contextual Header -->
+    <header class="sticky top-0 z-20 bg-surface/95 border-b border-outline-variant/50 px-page-margin py-gutter-md flex items-center justify-between">
+      <a href="../dapur/Dapur.html" aria-label="Kembali ke Dapur" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container border border-outline-variant/60 text-on-surface hover:bg-primary-container transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">arrow_back</span>
+      </a>
+      <span data-design-text-token="title-lg" class="font-title text-title-lg text-primary">Rekomendasi resep</span>
+      <a href="../profil/Profil.html" aria-label="Buka profil Rani" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container border border-outline-variant/60 text-primary hover:bg-primary-container transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person</span>
+      </a>
+    </header>
+
+    <main class="flex-1 px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Heading -->
+      <section class="flex flex-col gap-gutter-xs">
+        <h1 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-primary">Resep dari isi dapurmu</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Dipilih dari bahan yang tersedia, memprioritaskan bahan yang perlu segera dipakai.</p>
+      </section>
+
+      <!-- Filter Chips -->
+      <section class="flex flex-wrap items-center gap-gutter-sm" aria-label="Filter resep">
+        <button type="button" data-filter="all" aria-pressed="true" class="recipe-chip inline-flex items-center justify-center min-h-10 px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label">
+          <span data-design-text-token="label-md" class="text-label-md font-label">Semua</span>
+        </button>
+        <button type="button" data-filter="cepat" aria-pressed="false" class="recipe-chip inline-flex items-center gap-gutter-xs min-h-10 px-gutter-lg py-gutter-sm rounded-full bg-surface-container text-on-surface border border-outline-variant font-label hover:bg-primary-container">
+          <span class="material-symbols-outlined text-[16px] text-primary" aria-hidden="true">bolt</span>
+          <span data-design-text-token="label-md" class="text-label-md font-label">Cepat</span>
+        </button>
+        <button type="button" data-filter="hemat" aria-pressed="false" class="recipe-chip inline-flex items-center gap-gutter-xs min-h-10 px-gutter-lg py-gutter-sm rounded-full bg-surface-container text-on-surface border border-outline-variant font-label hover:bg-primary-container">
+          <span class="material-symbols-outlined text-[16px] text-primary" aria-hidden="true">savings</span>
+          <span data-design-text-token="label-md" class="text-label-md font-label">Hemat</span>
+        </button>
+        <button type="button" data-filter="vegetarian" aria-pressed="false" class="recipe-chip inline-flex items-center gap-gutter-xs min-h-10 px-gutter-lg py-gutter-sm rounded-full bg-surface-container text-on-surface border border-outline-variant font-label hover:bg-primary-container">
+          <span class="material-symbols-outlined text-[16px] text-primary" aria-hidden="true">eco</span>
+          <span data-design-text-token="label-md" class="text-label-md font-label">Vegetarian</span>
+        </button>
+      </section>
+
+      <!-- Recipe Cards -->
+      <section class="flex flex-col gap-gutter-lg pb-gutter-sm">
+
+        <!-- Recipe 1 -->
+        <article data-tags="cepat hemat vegetarian" class="recipe-card bg-surface-container rounded-lg overflow-hidden border border-outline-variant/60 shadow-sm flex flex-col">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCUwuuCKtBT8jBb7qfCC-d5IdG38Uqybi7HW2WsMw6k1aLx0g736sMo7uplwj8dd1L1YiAw4gCIJruhlcrzFm2xl9eAvW0vRYvSEg-fQFwZQejfmLpueryqtNXO9HVBiBktzgopKG3GxPUXwEyGWJRkleWVWlsceCYfbI6xnSNVcL6ctv4ItMWG0ieZKenBx3YIy1nOYh4jWGYytC0GNYp9Sj-7_hNn6UqWa0tedkMVQtCP5rb-5v29IIw7Ng" alt="Tumis Bayam Bawang Putih dalam mangkuk keramik" class="w-full h-48 object-cover" data-stitch-original-src="a0ab43ed83ef1f2c===../../images/recipe_tumis_bayam.jpg">
+          <div class="p-card-pad flex flex-col gap-gutter-md">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Tumis Bayam Bawang Putih</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant mt-gutter-xs">15 menit • Mudah • Vegetarian</p>
+              </div>
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-primary-container text-on-primary-container shrink-0">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums">4 dari 5 bahan tersedia</span>
+              </span>
+            </header>
+            <div class="flex items-center gap-gutter-xs text-on-secondary-container bg-secondary-container/70 px-gutter-md py-gutter-xs rounded-DEFAULT">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">shopping_bag</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm">Belum tersedia: Minyak goreng</span>
+            </div>
+            <footer class="pt-gutter-xs">
+              <a href="../detail-resep/DetailResep.html" class="w-full inline-flex items-center justify-center min-h-12 px-gutter-xl rounded-full bg-primary text-on-primary font-label hover:opacity-90">
+                <span data-design-text-token="label-lg" class="text-label-lg font-label">Lihat resep</span>
+              </a>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Recipe 2 -->
+        <article data-tags="cepat hemat" class="recipe-card bg-surface-container rounded-lg overflow-hidden border border-outline-variant/60 shadow-sm flex flex-col">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA6dTVH8-_OQLK_gLDzvpAI-rRliWXXpznw2VZ4P6KAHyZL31FtCK3Mswz_xzjI37CMv1UXLR0Dvmvar7747KQOCEAKKj-mBYA9ZnSJ_qiTR6hTFJvva4nSb_DChjQezXXxHNAAHssl-vEkMj9UZyRcQl8tICIt2Ft-KBosE15Ux41w2iLCXwkJZ-nLANGwOIpTgAJjDFQyH8pGg1XIKyrg_0KYeutgxrkKCRS0TO-ApjHTkulu8M1VBmEVn6k" alt="Telur Dadar Sayur dengan irisan timun dan tomat" class="w-full h-48 object-cover" data-stitch-original-src="991981be8555ffad===../../images/recipe_telur_dadar.jpg">
+          <div class="p-card-pad flex flex-col gap-gutter-md">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Telur Dadar Tomat &amp; Daun Bawang</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant mt-gutter-xs">10 menit • Mudah • Hemat</p>
+              </div>
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-primary-container text-on-primary-container shrink-0">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums">3 dari 4 bahan tersedia</span>
+              </span>
+            </header>
+            <div class="flex items-center gap-gutter-xs text-on-secondary-container bg-secondary-container/70 px-gutter-md py-gutter-xs rounded-DEFAULT">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">shopping_bag</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm">Belum tersedia: Daun bawang</span>
+            </div>
+            <footer class="pt-gutter-xs">
+              <a href="../detail-resep/DetailResep.html" class="w-full inline-flex items-center justify-center min-h-12 px-gutter-xl rounded-full bg-primary text-on-primary font-label hover:opacity-90">
+                <span data-design-text-token="label-lg" class="text-label-lg font-label">Lihat resep</span>
+              </a>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Recipe 3 -->
+        <article data-tags="hemat vegetarian" class="recipe-card bg-surface-container rounded-lg overflow-hidden border border-outline-variant/60 shadow-sm flex flex-col">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBPb2Z4ULmYwVGZ-bD4aBdggfBjXTub6nGu4UvKeusgB25rAJGi2AaSacYWkQNhKUOPD8CNDy-IMvawb4zBy-D7YuvGYXOhP_nfS3K2DGX37f_lo981pqR2B-0Tglo7JiwwWwdtyXKxfrlxMofbaNuR5S7nVxpXjz11vckqvSAnD27T3i4wmp0jgipN5-xl_l8tM_NKAHq80rOn3qea-liqOwjwYKxRnMUWzpmJ-KVx9gHvZi5uTRXLBaLn" alt="Sup Sayur Wortel Kentang hangat dengan bawang goreng" class="w-full h-48 object-cover" data-stitch-original-src="3a11e05cc290ec43===../../images/recipe_sup_sayur.jpg">
+          <div class="p-card-pad flex flex-col gap-gutter-md">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Sup Sayur Rumahan Hangat</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant mt-gutter-xs">25 menit • Mudah • Vegetarian</p>
+              </div>
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-primary-container text-on-primary-container shrink-0">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums">3 dari 5 bahan tersedia</span>
+              </span>
+            </header>
+            <div class="flex items-center gap-gutter-xs text-on-secondary-container bg-secondary-container/70 px-gutter-md py-gutter-xs rounded-DEFAULT">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">shopping_bag</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm">Belum tersedia: Wortel, Kentang</span>
+            </div>
+            <footer class="pt-gutter-xs">
+              <a href="../detail-resep/DetailResep.html" class="w-full inline-flex items-center justify-center min-h-12 px-gutter-xl rounded-full bg-primary text-on-primary font-label hover:opacity-90">
+                <span data-design-text-token="label-lg" class="text-label-lg font-label">Lihat resep</span>
+              </a>
+            </footer>
+          </div>
+        </article>
+
+      </section>
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav aria-label="Navigasi utama" class="sticky bottom-0 z-20 bg-surface-container border-t border-outline-variant/60 px-gutter-sm py-gutter-xs grid grid-cols-4 items-center">
+      <a href="../beranda/Beranda.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-sm rounded-md text-on-surface-variant hover:text-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Beranda</span>
+      </a>
+      <a href="../dapur/Dapur.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-sm rounded-md text-primary bg-primary-container/50">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">kitchen</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Dapur</span>
+      </a>
+      <a href="../riwayat/Riwayat.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-sm rounded-md text-on-surface-variant hover:text-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">receipt_long</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Riwayat</span>
+      </a>
+      <a href="../profil/Profil.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-sm rounded-md text-on-surface-variant hover:text-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Profil</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    const recipeChips = document.querySelectorAll('.recipe-chip');
+    const recipeCards = document.querySelectorAll('.recipe-card');
+    recipeChips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        const filter = chip.dataset.filter;
+        recipeChips.forEach((c) => {
+          const active = c === chip;
+          c.setAttribute('aria-pressed', active ? 'true' : 'false');
+          c.className = active
+            ? 'recipe-chip inline-flex items-center gap-gutter-xs min-h-10 px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label'
+            : 'recipe-chip inline-flex items-center gap-gutter-xs min-h-10 px-gutter-lg py-gutter-sm rounded-full bg-surface-container text-on-surface border border-outline-variant font-label hover:bg-primary-container';
+        });
+        recipeCards.forEach((card) => {
+          const tags = card.dataset.tags || '';
+          if (filter === 'all' || tags.includes(filter)) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+  </script>
+
+
+</body></html>

@@ -1,0 +1,252 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DapurHemat — Periksa Hasil Scan</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="45d694e068bb8b44===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#385943',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E2EFE0',
+        'on-primary-container': '#1D3525',
+        'hijau-sage': '#7A9B76',
+        'on-hijau-sage': '#0F2215',
+        'hijau-gelap': '#385943',
+        'krem-hangat': '#F7F3E8',
+        'putih': '#FFFFFF',
+        'oranye-tomat': '#E9864A',
+        'on-oranye-tomat': '#2B1103',
+        'secondary': '#C65D24',
+        'on-secondary': '#101010',
+        'secondary-container': '#FFEDE5',
+        'on-secondary-container': '#532200',
+        'kuning-lembut': '#F2D98D',
+        'on-kuning-lembut': '#382C06',
+        'warning': '#F2D98D',
+        'on-warning': '#382C06',
+        'merah-lembut': '#C95D52',
+        'error': '#B5443A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#7A2018',
+        'abu-abu-teks': '#6B706A',
+        'surface': '#F7F3E8',
+        'on-surface': '#1C1C15',
+        'surface-container-low': '#FEFCF7',
+        'surface-container': '#FFFFFF',
+        'surface-container-high': '#EFEAE0',
+        'on-surface-variant': '#595E58',
+        'outline': '#8C918A',
+        'outline-variant': '#DFDBD0',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '20px',
+        'card-pad': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'numeric': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', fontWeight: '600' }],
+        'title-lg': ['16px', { lineHeight: '22px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', fontWeight: '500' }],
+        'numeric-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'numeric-md': ['16px', { lineHeight: '22px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto bg-surface flex flex-col">
+
+    <!-- Contextual Header -->
+    <header class="sticky top-0 z-20 bg-surface border-b border-outline-variant/50 px-page-margin py-gutter-md flex items-center justify-between">
+      <a href="../scan-struk/ScanStruk.html" aria-label="Kembali ke Scan Struk" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container border border-outline-variant/60 text-on-surface hover:bg-primary-container transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">arrow_back</span>
+      </a>
+      <h1 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Periksa hasil scan</h1>
+      <span class="w-11"></span>
+    </header>
+
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Light Warning Banner -->
+      <div class="rounded-md bg-warning/35 border border-warning px-card-pad py-gutter-md flex items-start gap-gutter-sm">
+        <span class="material-symbols-outlined text-[20px] text-on-warning shrink-0 mt-0.5" aria-hidden="true">info</span>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-warning">
+          Hasil scan bisa kurang tepat. Periksa sebelum menyimpan.
+        </p>
+      </div>
+
+      <!-- Store & Total Card -->
+      <!-- COMPONENT: card-elevated -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container rounded-lg p-card-pad border border-outline-variant/60 shadow-sm flex items-center justify-between gap-gutter-md">
+        <div>
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Pasar Segar Mandiri</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">28 Nov 2026 • 4 barang</p>
+        </div>
+        <div class="text-right">
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Total belanja</p>
+          <p id="receiptTotal" data-design-text-token="numeric-lg" class="font-numeric text-numeric-lg text-primary tabular-nums">Rp47.000</p>
+        </div>
+      </article>
+
+      <!-- Scanned Items List -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Daftar barang</h2>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Centang bahan makanan</span>
+        </div>
+
+        <div id="itemsList" class="flex flex-col gap-gutter-md">
+          <!-- Item 1 -->
+          <div class="bg-surface-container rounded-lg p-card-pad border border-outline-variant/60 shadow-sm flex items-center justify-between gap-gutter-sm">
+            <label class="flex items-center gap-gutter-md flex-1 cursor-pointer">
+              <input type="checkbox" checked class="mt-1 w-5 h-5 rounded-sm border-outline text-primary focus:ring-primary">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex flex-wrap items-center gap-gutter-xs">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Bayam Hijau</span>
+                  <span class="inline-flex items-center px-gutter-sm py-0.5 rounded-full bg-primary-container text-on-primary-container">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Bahan makanan</span>
+                  </span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">1 ikat • Rp4.500</p>
+              </div>
+            </label>
+            <button type="button" aria-label="Edit Bayam Hijau" class="edit-item-btn inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-low border border-outline-variant/60 text-on-surface-variant hover:bg-primary-container hover:text-primary">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit</span>
+            </button>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="bg-surface-container rounded-lg p-card-pad border border-outline-variant/60 shadow-sm flex items-center justify-between gap-gutter-sm">
+            <label class="flex items-center gap-gutter-md flex-1 cursor-pointer">
+              <input type="checkbox" checked class="mt-1 w-5 h-5 rounded-sm border-outline text-primary focus:ring-primary">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex flex-wrap items-center gap-gutter-xs">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Telur Ayam</span>
+                  <span class="inline-flex items-center px-gutter-sm py-0.5 rounded-full bg-primary-container text-on-primary-container">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Bahan makanan</span>
+                  </span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">10 butir • Rp22.000</p>
+              </div>
+            </label>
+            <button type="button" aria-label="Edit Telur Ayam" class="edit-item-btn inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-low border border-outline-variant/60 text-on-surface-variant hover:bg-primary-container hover:text-primary">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit</span>
+            </button>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="bg-surface-container rounded-lg p-card-pad border border-outline-variant/60 shadow-sm flex items-center justify-between gap-gutter-sm">
+            <label class="flex items-center gap-gutter-md flex-1 cursor-pointer">
+              <input type="checkbox" checked class="mt-1 w-5 h-5 rounded-sm border-outline text-primary focus:ring-primary">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex flex-wrap items-center gap-gutter-xs">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Tomat Merah</span>
+                  <span class="inline-flex items-center px-gutter-sm py-0.5 rounded-full bg-primary-container text-on-primary-container">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Bahan makanan</span>
+                  </span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">500 gram • Rp8.000</p>
+              </div>
+            </label>
+            <button type="button" aria-label="Edit Tomat Merah" class="edit-item-btn inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-low border border-outline-variant/60 text-on-surface-variant hover:bg-primary-container hover:text-primary">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit</span>
+            </button>
+          </div>
+
+          <!-- Item 4 (Non-food item, unchecked by default) -->
+          <div class="bg-surface-container rounded-lg p-card-pad border border-outline-variant/60 shadow-sm flex items-center justify-between gap-gutter-sm">
+            <label class="flex items-center gap-gutter-md flex-1 cursor-pointer">
+              <input type="checkbox" class="mt-1 w-5 h-5 rounded-sm border-outline text-primary focus:ring-primary">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex flex-wrap items-center gap-gutter-xs">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Sabun Cuci Piring</span>
+                  <span class="inline-flex items-center px-gutter-sm py-0.5 rounded-full bg-surface-container-high text-on-surface-variant">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Non-bahan</span>
+                  </span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">1 botol • Rp12.500</p>
+              </div>
+            </label>
+            <button type="button" aria-label="Edit Sabun Cuci Piring" class="edit-item-btn inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-low border border-outline-variant/60 text-on-surface-variant hover:bg-primary-container hover:text-primary">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom Actions -->
+      <section class="flex flex-col gap-gutter-md pt-gutter-sm pb-gutter-lg">
+        <!-- COMPONENT: button-secondary -->
+        <button type="button" id="addItemBtn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-12 px-gutter-xl py-gutter-md rounded-full bg-surface-container text-primary border border-outline-variant font-label transition-colors duration-state-change hover:bg-primary-container">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add</span>
+          <span data-design-text-token="label-lg" class="text-label-lg font-label">Tambah item</span>
+        </button>
+
+        <!-- COMPONENT: button-primary -->
+        <a href="../dapur/Dapur.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-12 px-gutter-xl py-gutter-md rounded-full bg-primary text-on-primary font-label shadow-sm transition-colors duration-state-change hover:opacity-90">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">check</span>
+          <span data-design-text-token="label-lg" class="text-label-lg font-label">Simpan belanja</span>
+        </a>
+      </section>
+
+    </main>
+  </div>
+
+
+</body></html>

@@ -1,0 +1,1 @@
+{"name":"DapurHemat","description":"Aplikasi pencatat belanja dapur, pemindai struk pintar, pengelola stok bahan makanan, dan rekomendasi resep rumahan hemat.","requestFramePermissions":["camera"],"majorCapabilities":["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]}

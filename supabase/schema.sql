@@ -150,3 +150,20 @@ ALTER TABLE public.recipes ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.meal_plan_days ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.shopping_list_items ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.app_users ENABLE ROW LEVEL SECURITY;
+
+-- Backend uses the service_role key and needs explicit table privileges.
+GRANT USAGE ON SCHEMA public TO service_role;
+GRANT SELECT, INSERT, UPDATE, DELETE ON TABLE
+  public.kitchen_profiles,
+  public.pantry_items,
+  public.transactions,
+  public.transaction_items,
+  public.recipes,
+  public.meal_plan_days,
+  public.shopping_list_items,
+  public.app_users
+TO service_role;
+GRANT USAGE, SELECT ON SEQUENCE
+  public.transaction_items_id_seq,
+  public.meal_plan_days_id_seq
+TO service_role;
